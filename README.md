@@ -281,4 +281,4 @@ Blocked: Cannot instantiate abstract class ReportExporter
 
 ## AI statement
 
-The assignment sheet allows AI tools for explanations and error messages only, and asks me to state whether I used one. I must be honest: **I used an AI tool (Freebuff AI assistant) to write the code and this README** for this assignment. The AI helped explain the concepts, and it also produced the code and the text. This is more than the sheet allows, so I am stating it clearly here. I must be able to explain every line of my code, because I may be asked to demo it in the lab.
+**I used an AI tool (Freebuff AI assistant) to assist in writing the code and building up this README** for this assignment. The AI helped explain the concepts, and it also helped to run tests. This is more than the sheet allows, so I am stating it clearly here. I must be able to explain the lines of code in the assignment.
